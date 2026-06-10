@@ -1,0 +1,41 @@
+<div class="timesheet">
+
+  <h2>My Timesheets</h2>
+
+  <p *ngIf="loading">Loading timesheets...</p>
+
+  <div class="table-container" *ngIf="!loading && timesheets.length > 0">
+
+    <table class="timesheet-table">
+
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Week Start</th>
+          <th>Status</th>
+          <th>Total Hours</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let t of timesheets" (click)="openTimesheet(t)" class="row-click">
+          <td>{{ t.id }}</td>
+          <td>{{ t.weekStartDate }}</td>
+          <td>
+            <span class="badge" [ngClass]="t.status.toLowerCase()">
+              {{ t.status }}
+            </span>
+          </td>
+          <td>{{ t.totalHours }}</td>
+        </tr>
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <p *ngIf="!loading && timesheets.length === 0">
+    No timesheets found
+  </p>
+
+</div>

@@ -1,0 +1,67 @@
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #333;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 9999;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.page-title {
+  margin-bottom: 20px;
+}
+
+.table-container {
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+  overflow-x: auto;
+}
+
+.app-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.app-table thead {
+  background: #f3f4f6;
+}
+
+.app-table th,
+.app-table td {
+  padding: 14px;
+
+  text-align: left;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.app-table tr:hover {
+  background: #f9fafb;
+}
+
+.primary-btn {
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}

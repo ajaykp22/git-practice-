@@ -1,0 +1,393 @@
+/* ========================================
+   CREATE USER PAGE - SaaS STYLE
+======================================== */
+
+.create-user-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+
+  align-items: start;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+  background-color: #9ad2e1;
+  height: 100%;
+}
+
+/* ========================================
+   LEFT PANEL (FORM)
+======================================== */
+
+.form-panel {
+  background-color: rgba(191, 218, 222, 0.84);
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+
+  padding: 2rem;
+
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.05),
+    0 20px 50px rgba(15, 23, 42, 0.05);
+
+  transition: transform 0.25s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.page-header {
+  margin-bottom: 1.8rem;
+
+  h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.5px;
+  }
+
+  p {
+    color: #64748b;
+    font-size: 0.95rem;
+  }
+}
+
+/* ========================================
+   INPUTS
+======================================== */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+
+  margin-bottom: 1.2rem;
+
+  label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 0.4rem;
+  }
+
+  input {
+    padding: 0.85rem 1rem;
+
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+
+    font-size: 0.95rem;
+
+    transition: all 0.25s ease;
+
+    background: #e0eaea;
+
+    &:focus {
+      outline: none;
+      border-color: #6366f1;
+      background-color: rgba(191, 218, 222, 0.84);
+
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+    }
+
+    &::placeholder {
+      color: #94a3b8;
+    }
+  }
+}
+
+/* ========================================
+   ROLE SECTION
+======================================== */
+
+.role-section {
+  margin-top: 1.5rem;
+
+  label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+    display: block;
+    margin-bottom: 0.8rem;
+  }
+}
+
+.role-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+
+  @media (max-width: 500px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.role-card {
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+
+  padding: 1.2rem;
+
+  cursor: pointer;
+
+  text-align: center;
+
+  background-color: rgba(191, 218, 222, 0.84);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: #c7d2fe;
+
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.1);
+  }
+
+  .role-icon {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  h4 {
+    margin: 0;
+    font-size: 1rem;
+    color: #0f172a;
+  }
+
+  span {
+    font-size: 0.8rem;
+    color: #64748b;
+  }
+
+  &.selected {
+    border-color: #2c00f3;
+    background: rgba(99, 102, 241, 0.05);
+
+    box-shadow: 0 12px 30px rgba(99, 102, 241, 0.15);
+
+    transform: translateY(-2px);
+  }
+}
+
+/* ========================================
+   CREATE BUTTON
+======================================== */
+
+.create-btn {
+  width: 100%;
+
+  margin-top: 1.8rem;
+
+  padding: 1rem 1.2rem;
+
+  border: none;
+  border-radius: 14px;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  color: #ffffff;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #4f46e5
+  );
+
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.25);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px rgba(99, 102, 241, 0.35);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+/* ========================================
+   SUCCESS & ERROR
+======================================== */
+
+.success-message,
+.error-message {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+
+  border-radius: 12px;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.success-message {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+}
+
+.error-message {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+/* ========================================
+   RIGHT PANEL (PREVIEW)
+======================================== */
+
+.preview-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: sticky;
+  top: 2rem;
+
+  @media (max-width: 900px) {
+    position: static;
+  }
+}
+
+.preview-card {
+  width: 100%;
+
+//   background: linear-gradient(
+//     135deg,
+//     #ffffff,
+//     #f8fafc
+//   );
+
+  background-color: rgba(191, 218, 222, 0.84);
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 24px;
+
+  padding: 2rem;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 35px rgba(15, 23, 42, 0.06);
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* ========================================
+   AVATAR
+======================================== */
+
+.preview-avatar {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 1rem;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 2rem;
+  font-weight: 800;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #a855f7
+  );
+
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.25);
+}
+
+/* ========================================
+   PREVIEW TEXT
+======================================== */
+
+.preview-card h3 {
+  margin: 0.5rem 0 0.3rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.preview-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #64748b;
+  word-break: break-word;
+}
+
+/* ========================================
+   ROLE BADGE
+======================================== */
+
+.preview-role {
+  display: inline-block;
+
+  margin-top: 1rem;
+
+  padding: 0.4rem 0.9rem;
+
+  border-radius: 999px;
+
+  background: rgba(99, 102, 241, 0.1);
+
+  color: #4f46e5;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+  .create-user-container {
+    padding: 1rem;
+  }
+
+  .form-panel {
+    padding: 1.5rem;
+  }
+
+  .preview-card {
+    padding: 1.5rem;
+  }
+}

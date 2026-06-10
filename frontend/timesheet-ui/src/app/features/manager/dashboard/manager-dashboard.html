@@ -1,0 +1,48 @@
+<div class="dashboard-header">
+
+  <h2 class="page-title">
+    Manager Dashboard
+  </h2>
+
+  <p class="subtitle" *ngIf="loading">
+    Loading...
+  </p>
+
+</div>
+
+<div class="dashboard-grid" *ngIf="dashboard">
+
+  <div class="card stat-card">
+    <div class="card-top">
+      <span class="icon">📝</span>
+      <h3>Pending Reviews</h3>
+    </div>
+
+    <p class="stat-value">
+      {{ dashboard.pendingReviews }}
+    </p>
+  </div>
+
+  <div class="card stat-card">
+    <div class="card-top">
+      <span class="icon">✅</span>
+      <h3>Approved</h3>
+    </div>
+
+    <p class="stat-value">
+      {{ dashboard.approved }}
+    </p>
+  </div>
+
+  <div class="card stat-card highlight">
+    <div class="card-top">
+      <span class="icon">❌</span>
+      <h3>Rejected</h3>
+    </div>
+
+    <p class="stat-value">
+      {{ dashboard.rejected }}
+    </p>
+  </div>
+
+</div>

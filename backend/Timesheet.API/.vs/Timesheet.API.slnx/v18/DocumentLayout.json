@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\TimesheetManagement\\Timesheet.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31811016-0589-141C-B3AC-68C7A1BA44E5}|..\\Timesheet.Infrastructure\\Timesheet.Infrastructure.csproj|c:\\timesheetmanagement\\timesheet.infrastructure\\seed\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|c:\\timesheetmanagement\\timesheet.api\\timesheet.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|solutionrelative:timesheet.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B025AF2-A609-BAC1-0EFC-E16E882D378E}|..\\Timesheet.Domain\\Timesheet.Domain.csproj|c:\\timesheetmanagement\\timesheet.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|c:\\timesheetmanagement\\timesheet.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|c:\\timesheetmanagement\\timesheet.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A415574F-C515-E3DA-14A0-BE60A906CD8C}|..\\Timesheet.Application\\Timesheet.Application.csproj|c:\\timesheetmanagement\\timesheet.application\\models\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|c:\\timesheetmanagement\\timesheet.api\\controllers\\timesheetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{787C6EC7-60AF-F66F-884A-2462A60AD2EF}|Timesheet.API.csproj|solutionrelative:controllers\\timesheetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "..\\Timesheet.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "RelativeToolTip": "..\\Timesheet.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T09:12:20.258Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TimesheetController.cs",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.API\\Controllers\\TimesheetController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TimesheetController.cs",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.API\\Controllers\\TimesheetController.cs",
+              "RelativeToolTip": "Controllers\\TimesheetController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAcwHYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:43:45.07Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Timesheet.API.csproj",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.API\\Timesheet.API.csproj",
+              "RelativeDocumentMoniker": "Timesheet.API.csproj",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.API\\Timesheet.API.csproj",
+              "RelativeToolTip": "Timesheet.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T08:06:32.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.Domain\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "..\\Timesheet.Domain\\Entities\\Project.cs",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.Domain\\Entities\\Project.cs",
+              "RelativeToolTip": "..\\Timesheet.Domain\\Entities\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T08:05:49.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-08T06:54:59.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.Application\\Models\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "..\\Timesheet.Application\\Models\\JwtSettings.cs",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.Application\\Models\\JwtSettings.cs",
+              "RelativeToolTip": "..\\Timesheet.Application\\Models\\JwtSettings.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:53:27.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\TimesheetManagement\\Timesheet.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\TimesheetManagement\\Timesheet.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:52:58.254Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<div class="dashboard">
+
+  <h2>Dashboard</h2>
+
+  <p>Welcome back 👋</p>
+
+  <p class="role">
+    Logged in as: <b>{{ role }}</b>
+  </p>
+
+  <div class="stats">
+
+    <div class="card" (click)="goTo('projects')">
+  <h3>Projects</h3>
+  <p>{{ stats.projects }}</p>
+</div>
+
+<div class="card" (click)="goTo('assignments')">
+  <h3>Assignments</h3>
+  <p>{{ stats.assignments }}</p>
+</div>
+
+<div class="card" [routerLink]="['/timesheets']">
+    <h3>Timesheets</h3>
+  <p>{{ stats.timesheets }}</p>
+</div>
+
+  </div>
+
+</div>

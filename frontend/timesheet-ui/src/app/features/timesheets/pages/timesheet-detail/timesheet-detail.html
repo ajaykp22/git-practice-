@@ -1,0 +1,188 @@
+<div class="timesheet-detail">
+
+  <!-- HEADER -->
+  <div class="header">
+
+    <h2>Timesheet Details</h2>
+
+    <div *ngIf="timesheet">
+
+      <p>
+        <b>Week:</b>
+        {{ timesheet.weekStartDate }}
+      </p>
+
+      <p>
+        <b>Status:</b>
+        {{ timesheet.status }}
+      </p>
+
+      <p>
+        <b>Total Hours:</b>
+        {{ timesheet.totalHours }}
+      </p>
+
+    </div>
+
+  </div>
+
+  <hr />
+
+  <!-- ENTRIES TABLE -->
+  <h3>Entries</h3>
+
+  <p *ngIf="entries.length === 0">
+    No entries found
+  </p>
+
+  <table
+    *ngIf="entries.length > 0"
+    border="1"
+    width="100%">
+
+    <thead>
+      <tr>
+        <th>Project</th>
+        <th>Date</th>
+        <th>Hours</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let e of entries">
+
+        <td>{{ e.projectName }}</td>
+
+        <td>{{ e.workDate }}</td>
+
+        <td>{{ e.hours }}</td>
+
+        <td>{{ e.description }}</td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+  <hr />
+
+  <!-- EMPLOYEE SECTION -->
+  <div
+    *ngIf="
+      role === 'Employee' &&
+      timesheet?.status === 'Draft'
+    ">
+
+    <div class="add-entry">
+
+      <h3>Add Entry</h3>
+
+      <select [(ngModel)]="newEntry.projectId">
+
+        <option [value]="0">
+          Select Project
+        </option>
+
+        <option
+          *ngFor="let project of projects"
+          [value]="project.projectId">
+
+          {{ project.projectName }}
+
+        </option>
+
+      </select>
+
+      <input
+        type="date"
+        [(ngModel)]="newEntry.workDate" />
+
+      <input
+        type="number"
+        placeholder="Hours"
+        [(ngModel)]="newEntry.hours" />
+
+      <input
+        type="text"
+        placeholder="Description"
+        [(ngModel)]="newEntry.description" />
+
+      <button
+        (click)="addEntry()"
+        [disabled]="adding">
+
+        {{ adding ? 'Adding...' : 'Add Entry' }}
+
+      </button>
+
+    </div>
+
+    <br />
+
+    <button
+      (click)="submitTimesheet()"
+      [disabled]="submitting">
+
+      {{
+        submitting
+          ? 'Submitting...'
+          : 'Submit Timesheet'
+      }}
+
+    </button>
+
+  </div>
+
+  <!-- MANAGER SECTION -->
+  <div
+    *ngIf="
+      role === 'Manager' &&
+      timesheet?.status === 'Submitted'
+    ">
+
+    <hr />
+
+    <h3>Manager Review</h3>
+
+    <button
+      (click)="approveTimesheet()"
+      [disabled]="processing">
+
+      {{
+        processing
+          ? 'Processing...'
+          : 'Approve'
+      }}
+
+    </button>
+
+    <br /><br />
+
+    <textarea
+      rows="4"
+      cols="50"
+      placeholder="Reject comment"
+      [(ngModel)]="rejectComment">
+
+    </textarea>
+
+    <br /><br />
+
+    <button
+      (click)="rejectTimesheet()"
+      [disabled]="processing">
+
+      {{
+        processing
+          ? 'Processing...'
+          : 'Reject'
+      }}
+
+    </button>
+
+  </div>
+
+</div>

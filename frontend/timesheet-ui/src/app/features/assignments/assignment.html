@@ -1,0 +1,92 @@
+<div class="assignment">
+
+  <h2>Project Assignment</h2>
+
+
+  <!-- FORM -->
+  <form [formGroup]="assignmentForm" (ngSubmit)="createAssignment()">
+
+    <!-- EMPLOYEE -->
+    <label>Employee</label>
+    <select formControlName="employeeId">
+      <option value="">Select Employee</option>
+
+      <option *ngFor="let e of employees" [value]="e.id">
+        {{ e.name }}
+      </option>
+    </select>
+
+    <!-- PROJECT -->
+    <label>Project</label>
+    <select formControlName="projectId">
+      <option value="">Select Project</option>
+
+      <option *ngFor="let p of projects" [value]="p.id">
+        {{ p.projectName }}
+      </option>
+    </select>
+
+    <!-- START DATE -->
+    <label>Start Date</label>
+    <input type="date" formControlName="startDate" />
+
+    <!-- END DATE -->
+    <label>End Date</label>
+    <input type="date" formControlName="endDate" />
+
+    <!-- VALIDATION ERROR -->
+    <p *ngIf="assignmentForm.errors?.['dateInvalid']" class="error">
+      End date must be greater than or equal to start date
+    </p>
+
+    <p *ngIf="errorMessage" class="error">
+  {{ errorMessage }}
+    </p>
+
+    <!-- BUTTON -->
+    <button type="submit" [disabled]="assigning || assignmentForm.invalid">
+      {{ assigning ? 'Assigning...' : 'Assign Project' }}
+    </button>
+
+  </form>
+
+  <hr />
+
+  <!-- LOADING -->
+  <p *ngIf="loading">Loading assignments...</p>
+
+  <!-- TABLE -->
+  <div class="table-container">
+
+  <table *ngIf="!loading && assignments.length > 0" class="assignment-table">
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Employee</th>
+        <th>Project</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let a of assignments">
+        <td>{{ a.id }}</td>
+        <td>{{ a.employeeName }}</td>
+        <td>{{ a.projectName }}</td>
+        <td>{{ a.startDate | date:'dd/MM/yyyy' }}</td>
+        <td>{{ a.endDate | date:'dd/MM/yyyy' }}</td>    
+      </tr>
+    </tbody>
+
+  </table>
+
+</div>
+
+  <!-- EMPTY STATE -->
+  <p *ngIf="!loading && assignments.length === 0">
+    No assignments found
+  </p>
+
+</div>

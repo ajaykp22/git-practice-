@@ -1,0 +1,99 @@
+<div class="users-container">
+
+  <h2>Users</h2>
+
+  <p *ngIf="loading">Loading...</p>
+
+  <div class="users-list" *ngIf="!loading">
+
+    <div
+      class="user-card"
+      *ngFor="let u of users"
+    >
+
+      <!-- Header -->
+      <div
+        class="user-header"
+        (click)="toggleUser(u.id)"
+      >
+
+        <div class="user-main">
+          <div class="user-email">{{ u.email }}</div>
+
+          <div class="user-meta">
+            <span class="role">{{ u.role }}</span>
+
+            <span
+              class="status"
+              [class.active]="u.isActive"
+              [class.inactive]="!u.isActive"
+            >
+              {{ u.isActive ? 'Active' : 'Inactive' }}
+            </span>
+          </div>
+        </div>
+
+        <div
+          class="expand-icon"
+          [class.open]="expandedUserId === u.id"
+        >
+          ▼
+        </div>
+
+      </div>
+
+      <!-- Expandable Content -->
+      <div
+        class="user-details"
+        *ngIf="expandedUserId === u.id"
+      >
+
+        <div class="detail-row">
+          <span>ID</span>
+          <strong>{{ u.id }}</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Email</span>
+          <strong>{{ u.email }}</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Role</span>
+          <strong>{{ u.role }}</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Status</span>
+          <strong>
+            {{ u.isActive ? 'Active' : 'Inactive' }}
+          </strong>
+        </div>
+
+        <div class="actions">
+
+          <button
+            *ngIf="!u.isActive"
+            class="activate-btn"
+            (click)="activate(u.id)"
+          >
+            Activate
+          </button>
+
+          <button
+            *ngIf="u.isActive"
+            class="deactivate-btn"
+            (click)="deactivate(u.id)"
+          >
+            Deactivate
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

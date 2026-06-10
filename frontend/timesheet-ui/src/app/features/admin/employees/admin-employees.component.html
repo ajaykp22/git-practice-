@@ -1,0 +1,36 @@
+<div class="employees-container">
+
+  <h2>Employees</h2>
+
+  <p *ngIf="loading">Loading...</p>
+
+  <div class="employees-grid" *ngIf="!loading">
+
+    <div
+      class="employee-card"
+      *ngFor="let e of employees"
+    >
+
+      <div class="avatar">
+        {{ e.name?.charAt(0)?.toUpperCase() }}
+      </div>
+
+      <div class="employee-info">
+
+        <h3>{{ e.name }}</h3>
+
+        <p class="email">
+          {{ e.email }}
+        </p>
+
+        <div class="employee-id">
+          Employee #{{ e.id }}
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

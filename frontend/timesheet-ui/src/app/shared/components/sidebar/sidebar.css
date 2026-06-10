@@ -1,0 +1,18 @@
+.sidebar {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 260px;
+    height: calc(100vh - 70px);
+    background: white;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.08);
+    transition: transform .3s ease;
+    z-index: 1000;
+
+    transform: translateX(-100%);
+}
+
+.sidebar.open {
+    transform: translateX(0);
+}

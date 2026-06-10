@@ -1,0 +1,118 @@
+<div class="projects">
+
+  <h2>Projects</h2>
+
+  <!-- CREATE / UPDATE FORM -->
+  <form class="form" [formGroup]="projectForm" (ngSubmit)="createProject()">
+
+    <input
+      type="text"
+      placeholder="Project Code"
+      formControlName="projectCode"
+    />
+
+    <input
+      type="text"
+      placeholder="Project Name"
+      formControlName="projectName"
+    />
+
+    <input
+      type="text"
+      placeholder="Client Name"
+      formControlName="clientName"
+    />
+
+    <label>
+      <input type="checkbox" formControlName="isBillable" />
+      Billable Project
+    </label>
+
+    <button
+      type="submit"
+      [disabled]="creating || projectForm.invalid"
+    >
+      {{ editMode ? 'Update Project' : 'Create Project' }}
+    </button>
+
+    <!-- Cancel edit -->
+    <button
+      type="button"
+      *ngIf="editMode"
+      (click)="cancelEdit()"
+    >
+      Cancel
+    </button>
+
+  </form>
+
+  <hr />
+
+  <!-- LOADING -->
+  <p *ngIf="loading" class="loading-state">
+    Loading projects...
+  </p>
+
+  <!-- TABLE -->
+  <table *ngIf="!loading && projects.length > 0">
+
+  <tr>
+    <th>ID</th>
+    <th>Project Code</th>
+    <th>Project Name</th>
+    <th>Client</th>
+    <th>Billable</th>
+    <th>Status</th>
+    <th>Actions</th>
+  </tr>
+
+  <tr *ngFor="let p of projects">
+
+    <td>{{ p.id }}</td>
+    <td>{{ p.projectCode }}</td>
+    <td>{{ p.projectName }}</td>
+    <td>{{ p.clientName }}</td>
+    <td>{{ p.isBillable ? 'Yes' : 'No' }}</td>
+
+    <td>
+      <span
+        [class.active]="p.status === 'Active'"
+        [class.inactive]="p.status !== 'Active'"
+      >
+        {{ p.status }}
+      </span>
+    </td>
+
+    <td>
+
+      <button (click)="onEdit(p)">
+        Edit
+      </button>
+
+      <button
+        *ngIf="p.status === 'Inactive'"
+        (click)="activateProject(p.id)"
+      >
+        Activate
+      </button>
+
+      <button
+        *ngIf="p.status === 'Active'"
+        (click)="deactivateProject(p.id)"
+      >
+        Deactivate
+      </button>
+
+    </td>
+
+  </tr>
+
+</table>
+
+
+  <!-- EMPTY STATE -->
+  <div *ngIf="!loading && projects.length === 0" class="empty-state">
+    No projects available. Create your first project.
+  </div>
+
+</div>

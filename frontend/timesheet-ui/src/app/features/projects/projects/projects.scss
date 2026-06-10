@@ -1,0 +1,56 @@
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-badge.active {
+  background: #e6f7ee;
+  color: #1e7e34;
+  border: 1px solid #1e7e34;
+}
+
+.status-badge.inactive {
+  background: #fdeaea;
+  color: #c82333;
+  border: 1px solid #c82333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f9f9f9;
+}
+tr {
+  transition: background 0.2s ease;
+}
+
+tr:hover {
+  background: #f5f7ff;
+}
+.loading-state {
+  padding: 12px;
+  color: #666;
+  font-style: italic;
+}
+.empty-state {
+  margin-top: 16px;
+  padding: 20px;
+  text-align: center;
+  color: #888;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+}

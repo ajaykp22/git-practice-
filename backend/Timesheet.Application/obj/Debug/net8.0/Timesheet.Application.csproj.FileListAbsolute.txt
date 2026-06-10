@@ -1,0 +1,15 @@
+C:\TimesheetManagement\Timesheet.Application\bin\Debug\net8.0\Timesheet.Application.deps.json
+C:\TimesheetManagement\Timesheet.Application\bin\Debug\net8.0\Timesheet.Application.dll
+C:\TimesheetManagement\Timesheet.Application\bin\Debug\net8.0\Timesheet.Application.pdb
+C:\TimesheetManagement\Timesheet.Application\bin\Debug\net8.0\Timesheet.Domain.dll
+C:\TimesheetManagement\Timesheet.Application\bin\Debug\net8.0\Timesheet.Domain.pdb
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.csproj.AssemblyReference.cache
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.AssemblyInfoInputs.cache
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.AssemblyInfo.cs
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.csproj.CoreCompileInputs.cache
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timeshee.3A0854B5.Up2Date
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.dll
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\refint\Timesheet.Application.dll
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\Timesheet.Application.pdb
+C:\TimesheetManagement\Timesheet.Application\obj\Debug\net8.0\ref\Timesheet.Application.dll

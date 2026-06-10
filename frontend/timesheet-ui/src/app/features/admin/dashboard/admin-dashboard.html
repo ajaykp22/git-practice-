@@ -1,0 +1,47 @@
+<div class="dashboard-header">
+
+  <h2 class="page-title">
+    Admin Dashboard
+  </h2>
+
+  <p class="subtitle" *ngIf="loading">
+    Loading...
+  </p>
+
+</div>
+
+<div class="dashboard-grid" *ngIf="dashboard">
+
+  <div class="card stat-card">
+    <div class="card-top">
+      <span class="icon">👥</span>
+      <h3>Total Users</h3>
+    </div>
+    <p class="stat-value">{{ dashboard.totalUsers }}</p>
+  </div>
+
+  <div class="card stat-card">
+    <div class="card-top">
+      <span class="icon">🧑‍💼</span>
+      <h3>Employees</h3>
+    </div>
+    <p class="stat-value">{{ dashboard.employees }}</p>
+  </div>
+
+  <div class="card stat-card">
+    <div class="card-top">
+      <span class="icon">🧑‍✈️</span>
+      <h3>Managers</h3>
+    </div>
+    <p class="stat-value">{{ dashboard.managers }}</p>
+  </div>
+
+  <div class="card stat-card highlight">
+    <div class="card-top">
+      <span class="icon">⚡</span>
+      <h3>Active Users</h3>
+    </div>
+    <p class="stat-value">{{ dashboard.activeUsers }}</p>
+  </div>
+
+</div>

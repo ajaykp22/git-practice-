@@ -1,0 +1,206 @@
+<div class="projects-page">
+
+  <!-- PAGE HEADER -->
+  <div class="header">
+
+    <h2>Project Management</h2>
+
+    <p>
+      Create and manage projects across the organization
+    </p>
+
+  </div>
+
+  <!-- CONTENT AREA -->
+  <div class="content-layout">
+
+    <!-- CREATE PROJECT PANEL -->
+    <div class="create-card">
+
+      <div class="section-header">
+
+        <h3>Create Project</h3>
+
+        <span>
+          Add a new project to the system
+        </span>
+
+      </div>
+
+      <div class="form-group">
+
+        <label>Project Code</label>
+
+        <input
+          type="text"
+          placeholder="Enter project code"
+          [(ngModel)]="newProject.projectCode">
+
+      </div>
+
+      <div class="form-group">
+
+        <label>Project Name</label>
+
+        <input
+          type="text"
+          placeholder="Enter project name"
+          [(ngModel)]="newProject.projectName">
+
+      </div>
+
+      <div class="form-group">
+
+        <label>Client Name</label>
+
+        <input
+          type="text"
+          placeholder="Enter client name"
+          [(ngModel)]="newProject.clientName">
+
+      </div>
+
+      <label class="checkbox">
+
+        <input
+          type="checkbox"
+          [(ngModel)]="newProject.isBillable">
+
+        <span>Billable Project</span>
+
+      </label>
+
+      <button
+        class="create-btn"
+        (click)="createProject()"
+        [disabled]="creating">
+
+        {{
+          creating
+            ? 'Creating...'
+            : 'Create Project'
+        }}
+
+      </button>
+
+    </div>
+
+    <!-- PROJECT DIRECTORY -->
+    <div class="projects-section">
+
+      <div class="section-header">
+
+        <h3>Projects Directory</h3>
+
+        <span>
+          {{ projects.length }} Projects
+        </span>
+
+      </div>
+
+      <div
+        class="projects-grid"
+        *ngIf="projects.length > 0">
+
+        <div
+          class="project-card"
+          *ngFor="let project of projects">
+
+          <div class="project-top">
+
+            <div class="project-code">
+
+              {{ project.projectCode }}
+
+            </div>
+
+            <div
+              class="status-badge"
+              [class.active]="project.status === 'Active'"
+              [class.inactive]="project.status !== 'Active'">
+
+              {{ project.status }}
+
+            </div>
+
+          </div>
+
+          <div class="project-name">
+
+            {{ project.projectName }}
+
+          </div>
+
+          <div class="client-name">
+
+            {{ project.clientName }}
+
+          </div>
+
+          <div class="project-meta">
+
+            <span
+              class="billable-badge"
+              [class.billable]="project.isBillable">
+
+              {{
+                project.isBillable
+                  ? 'Billable'
+                  : 'Non-Billable'
+              }}
+
+            </span>
+
+          </div>
+
+          <div class="project-actions">
+
+            <button
+              *ngIf="project.status === 'Active'"
+              class="deactivate-btn"
+              (click)="deactivate(project.id)">
+
+              Deactivate
+
+            </button>
+
+            <button
+              *ngIf="project.status !== 'Active'"
+              class="activate-btn"
+              (click)="activate(project.id)">
+
+              Activate
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- EMPTY STATE -->
+
+      <div
+        class="empty-state"
+        *ngIf="projects.length === 0">
+
+        <div class="empty-icon">
+
+          📁
+
+        </div>
+
+        <h4>No Projects Yet</h4>
+
+        <p>
+          Create your first project to get started.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

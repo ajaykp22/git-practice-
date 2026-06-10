@@ -1,0 +1,167 @@
+<div class="reports-page">
+
+  <div class="header">
+
+    <h2>Reports & Analytics</h2>
+
+    <p>
+      Track utilization, productivity and project effort
+    </p>
+
+  </div>
+
+  <!-- FILTERS -->
+
+  <div class="filter-card">
+
+    <div class="filter-grid">
+
+      <div class="form-group">
+
+        <label>Start Date</label>
+
+        <input
+          type="date"
+          [(ngModel)]="startDate">
+
+      </div>
+
+      <div class="form-group">
+
+        <label>End Date</label>
+
+        <input
+          type="date"
+          [(ngModel)]="endDate">
+
+      </div>
+
+    </div>
+
+    <button
+      class="report-btn"
+      (click)="loadReports()">
+
+      Generate Reports
+
+    </button>
+
+  </div>
+
+  <!-- KPI CARDS -->
+
+  <div
+    class="summary-grid"
+    *ngIf="billableSummary">
+
+    <div class="summary-card billable">
+
+      <span class="summary-label">
+        Billable Hours
+      </span>
+
+      <h3>
+        {{ billableSummary.billableHours }}
+      </h3>
+
+    </div>
+
+    <div class="summary-card non-billable">
+
+      <span class="summary-label">
+        Non Billable Hours
+      </span>
+
+      <h3>
+        {{ billableSummary.nonBillableHours }}
+      </h3>
+
+    </div>
+
+  </div>
+
+  <!-- EMPLOYEE ANALYTICS -->
+
+  <div class="analytics-card">
+
+    <div class="section-header">
+
+      <h3>Employee Summary</h3>
+
+      <span>
+        {{ employeeSummary.length }} Employees
+      </span>
+
+    </div>
+
+    <div class="analytics-grid">
+
+      <div
+        class="analytics-item"
+        *ngFor="
+          let item of employeeSummary
+        ">
+
+        <div class="item-title">
+
+          {{ item.employeeName }}
+
+        </div>
+
+        <div class="item-value">
+
+          {{ item.totalHours }}
+
+          <span>hrs</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- PROJECT ANALYTICS -->
+
+  <div class="analytics-card">
+
+    <div class="section-header">
+
+      <h3>Project Summary</h3>
+
+      <span>
+        {{ projectSummary.length }} Projects
+      </span>
+
+    </div>
+
+    <div class="analytics-grid">
+
+      <div
+        class="analytics-item"
+        *ngFor="
+          let item of projectSummary
+        ">
+
+        <div class="item-title">
+
+          {{ item.projectName }}
+
+        </div>
+
+        <div class="item-value">
+
+          {{ item.totalHours }}
+
+          <span>hrs</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

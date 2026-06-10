@@ -1,0 +1,54 @@
+<h2>Pending Timesheets</h2>
+
+<div *ngIf="loading">
+  Loading...
+</div>
+
+<table
+  *ngIf="!loading && timesheets.length > 0"
+  border="1"
+  cellpadding="10"
+  cellspacing="0">
+
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Employee</th>
+      <th>Week Start</th>
+      <th>Status</th>
+      <th>Total Hours</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let t of timesheets">
+
+      <td>{{ t.id }}</td>
+
+      <td>{{ t.employeeName }}</td>
+
+      <td>{{ t.weekStartDate }}</td>
+
+      <td>{{ t.status }}</td>
+
+      <td>{{ t.totalHours }}</td>
+
+      <td>
+
+  <button (click)="openTimesheet(t.id)">
+    Open
+  </button>
+
+</td>
+
+    </tr>
+
+  </tbody>
+
+</table>
+
+<div *ngIf="!loading && timesheets.length === 0">
+  No pending timesheets found.
+</div>

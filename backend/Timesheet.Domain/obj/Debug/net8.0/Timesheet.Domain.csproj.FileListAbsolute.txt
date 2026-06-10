@@ -1,0 +1,11 @@
+C:\TimesheetManagement\Timesheet.Domain\bin\Debug\net8.0\Timesheet.Domain.deps.json
+C:\TimesheetManagement\Timesheet.Domain\bin\Debug\net8.0\Timesheet.Domain.dll
+C:\TimesheetManagement\Timesheet.Domain\bin\Debug\net8.0\Timesheet.Domain.pdb
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\Timesheet.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\Timesheet.Domain.AssemblyInfoInputs.cache
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\Timesheet.Domain.AssemblyInfo.cs
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\Timesheet.Domain.csproj.CoreCompileInputs.cache
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\Timesheet.Domain.dll
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\refint\Timesheet.Domain.dll
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\Timesheet.Domain.pdb
+C:\TimesheetManagement\Timesheet.Domain\obj\Debug\net8.0\ref\Timesheet.Domain.dll

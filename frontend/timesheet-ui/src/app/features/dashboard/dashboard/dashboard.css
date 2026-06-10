@@ -1,0 +1,22 @@
+.dashboard {
+  padding: 20px;
+}
+
+.role {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 200px;
+  padding: 15px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #ddd;
+}

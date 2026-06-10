@@ -1,0 +1,41 @@
+<h2>Pending Timesheets</h2>
+
+<p *ngIf="loading">Loading...</p>
+
+<div *ngIf="!loading && timesheets.length > 0" class="timesheet-list">
+
+  <div class="timesheet-card" *ngFor="let t of timesheets">
+
+    <div class="timesheet-info">
+
+      <div class="week">
+        Week: {{ t.weekStartDate }}
+      </div>
+
+      <div class="meta">
+
+        <span class="status">
+          {{ t.status }}
+        </span>
+
+        <span class="hours">
+          {{ t.totalHours }} hrs
+        </span>
+
+      </div>
+
+    </div>
+
+    <div class="actions">
+      <button (click)="open(t)">
+        Review
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+<p *ngIf="!loading && timesheets.length === 0">
+  No pending timesheets
+</p>

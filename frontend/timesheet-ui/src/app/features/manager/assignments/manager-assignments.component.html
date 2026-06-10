@@ -1,0 +1,218 @@
+<div class="assignments-page">
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+    <h2>Project Assignments</h2>
+
+    <p>
+      Assign employees to active projects
+    </p>
+
+  </div>
+
+  <!-- MAIN LAYOUT -->
+
+  <div class="content-layout">
+
+    <!-- CREATE ASSIGNMENT -->
+
+    <div class="create-card">
+
+      <div class="section-header">
+
+        <h3>Assign Project</h3>
+
+        <span>
+          Create a new project assignment
+        </span>
+
+      </div>
+
+      <div class="form-group">
+
+        <label>Employee</label>
+
+        <select
+          [(ngModel)]="newAssignment.employeeId">
+
+          <option [value]="0">
+            Select Employee
+          </option>
+
+          <option
+            *ngFor="let emp of employees"
+            [value]="emp.id">
+
+            {{ emp.name }}
+
+          </option>
+
+        </select>
+
+      </div>
+
+      <div class="form-group">
+
+        <label>Project</label>
+
+        <select
+          [(ngModel)]="newAssignment.projectId">
+
+          <option [value]="0">
+            Select Project
+          </option>
+
+          <option
+            *ngFor="let project of projects"
+            [value]="project.id">
+
+            {{ project.projectCode }}
+            -
+            {{ project.projectName }}
+
+          </option>
+
+        </select>
+
+      </div>
+
+      <div class="form-group">
+
+        <label>Start Date</label>
+
+        <input
+          type="date"
+          [(ngModel)]="newAssignment.startDate">
+
+      </div>
+
+      <div class="form-group">
+
+        <label>End Date</label>
+
+        <input
+          type="date"
+          [(ngModel)]="newAssignment.endDate">
+
+      </div>
+
+      <button
+        class="assign-btn"
+        (click)="createAssignment()"
+        [disabled]="creating">
+
+        {{
+          creating
+            ? 'Assigning...'
+            : 'Assign Project'
+        }}
+
+      </button>
+
+    </div>
+
+    <!-- ASSIGNMENTS DIRECTORY -->
+
+    <div class="assignments-section">
+
+      <div class="section-header">
+
+        <h3>Assignments Directory</h3>
+
+        <span>
+          {{ assignments.length }} Assignments
+        </span>
+
+      </div>
+
+      <div
+        class="assignments-grid"
+        *ngIf="assignments.length > 0">
+
+        <div
+          class="assignment-card"
+          *ngFor="let assignment of assignments">
+
+          <div class="employee-info">
+
+            <div class="avatar">
+
+              {{
+                assignment.employeeName
+                  .charAt(0)
+                  .toUpperCase()
+              }}
+
+            </div>
+
+            <div>
+
+              <div class="employee-name">
+
+                {{ assignment.employeeName }}
+
+              </div>
+
+              <div class="assignment-label">
+
+                Assigned To
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="project-name">
+
+            {{ assignment.projectName }}
+
+          </div>
+
+          <div class="assignment-dates">
+
+            <span>
+              {{ assignment.startDate }}
+            </span>
+
+            <span class="arrow">
+              →
+            </span>
+
+            <span>
+              {{ assignment.endDate }}
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- EMPTY STATE -->
+
+      <div
+        class="empty-state"
+        *ngIf="assignments.length === 0">
+
+        <div class="empty-icon">
+
+          🔗
+
+        </div>
+
+        <h4>No Assignments Yet</h4>
+
+        <p>
+          Assign employees to projects to get started.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

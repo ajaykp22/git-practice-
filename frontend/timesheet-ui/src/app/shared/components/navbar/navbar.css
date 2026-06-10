@@ -1,0 +1,36 @@
+.navbar-custom{
+
+height:70px;
+
+background:white;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 24px;
+
+box-shadow:0 2px 12px rgba(0,0,0,.05);
+}
+
+.left{
+
+display:flex;
+align-items:center;
+gap:16px;
+
+}
+
+.menu-btn{
+
+border:none;
+
+background:transparent;
+
+font-size:22px;
+
+cursor:pointer;
+
+}

@@ -1,0 +1,64 @@
+<div class="layout">
+
+  <aside class="sidebar">
+
+    <div class="sidebar-header">
+
+  <div class="logo-box">
+    <div class="logo-icon">M</div>
+
+    <div class="logo-text">
+      <h3>Manager Panel</h3>
+      <p>Timesheet Management</p>
+    </div>
+  </div>
+
+</div>
+
+    <div class="nav-links">
+
+      <a routerLink="/manager" routerLinkActive="active">
+        📊 Dashboard
+      </a>
+
+      <a routerLink="/manager/pending" routerLinkActive="active">
+        ⏳ Pending Approvals
+      </a>
+      <a routerLink="/manager/projects"
+     routerLinkActive="active">
+
+    📁 Projects
+
+  </a>
+
+  <a routerLink="/manager/assignments"
+     routerLinkActive="active">
+
+    👥 Assignments
+
+  </a>
+
+  <a routerLink="/manager/reports"
+     routerLinkActive="active">
+
+    📈 Reports
+
+  </a>
+
+    </div>
+
+    <div class="sidebar-footer">
+
+      <button class="logout-btn" (click)="logout()">
+        Logout
+      </button>
+
+    </div>
+
+  </aside>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+
+</div>

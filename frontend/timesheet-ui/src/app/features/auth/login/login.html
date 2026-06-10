@@ -1,0 +1,79 @@
+<div class="login-page">
+
+  <div class="bg-circle bg-circle-1"></div>
+  <div class="bg-circle bg-circle-2"></div>
+
+  <div class="login-left">
+    <div class="brand-content">
+      <h1>Timesheet Pro</h1>
+      <p>
+        Smart workforce tracking and project management platform.
+      </p>
+
+      <div class="features">
+        <div class="feature-item">
+          <span>✓</span>
+          <p>Track employee productivity</p>
+        </div>
+
+        <div class="feature-item">
+          <span>✓</span>
+          <p>Manage projects efficiently</p>
+        </div>
+
+        <div class="feature-item">
+          <span>✓</span>
+          <p>Enterprise-grade reporting</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="login-right">
+
+    <div class="login-card">
+
+      <div class="login-header">
+        <h2>Welcome Back</h2>
+        <p>Please login to continue</p>
+      </div>
+
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+        <div class="input-group">
+          <label>Email</label>
+          <input
+            type="email"
+            formControlName="email"
+            placeholder="Enter your email"
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+          <input
+            type="password"
+            formControlName="password"
+            placeholder="Enter your password"
+          />
+        </div>
+
+        <button
+          type="submit"
+          class="login-btn"
+          [disabled]="loading"
+        >
+          {{ loading ? 'Logging in...' : 'Login' }}
+        </button>
+
+      </form>
+
+      <p class="error-message" *ngIf="error">
+        {{ error }}
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
