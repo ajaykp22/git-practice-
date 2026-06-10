@@ -14,4 +14,8 @@ public class User : BaseEntity
     public UserRole Role { get; set; }
 
     public bool IsActive { get; set; } = true;
+
+    public ICollection<UserAddress> Addresses { get; set; }
+    = new List<UserAddress>();
+
 }

@@ -14,6 +14,8 @@ public class AppDbContext : DbContext
 
     public DbSet<User> Users { get; set; }
 
+    public DbSet<UserAddress> UserAddresses { get; set; }
+
     public DbSet<Project> Projects { get; set; }
 
     public DbSet<ProjectAssignment> ProjectAssignments { get; set; }
